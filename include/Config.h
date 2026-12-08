@@ -6,11 +6,11 @@
 #define LED_TEST_DELAY_MS         2000
 #define STEPPER_DELAY_MS	        20
 #define STEPPER_DEMO_DELAY_MS     1000
-#define RAMP_DOWN_TIME_MS         2000
+#define RAMP_DOWN_TIME_MS         5000
 #define BRAKING_TIME_MS            150
 
 // Default Values
-#define DC_MOTOR_SPEED              80 // [0,255]
+#define DC_MOTOR_SPEED             100 // [0,255]
 #define DEBOUNCE_DELAY              20
 
 // Conveyor States
@@ -24,10 +24,17 @@
 #define WHITE                        2
 #define STEEL                        3
 
+/* Mins and Maxes
+Aluminium: 36, 48
+Steel:     288, 455
+White:     852, 903
+Black:     916, 926
+*/
+
 // Shininess Thresholds
-#define AS_THRESHOLD                60 // Just below min steel
-#define SW_THRESHOLD               850 // Just below min white
-#define WB_THRESHOLD               918 // Just below min black
+#define AS_THRESHOLD               150 // Just below min steel 
+#define SW_THRESHOLD               800 // Just below min white
+#define WB_THRESHOLD               909 // Just below min black
 
 // System States
 #define PAUSE                        0
